@@ -1,0 +1,1 @@
+(c) buildingSMART International Ltd. Except where otherwise noted, content on this site is licensed under a Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) license.
