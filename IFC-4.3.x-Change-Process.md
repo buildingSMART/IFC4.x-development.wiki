@@ -31,10 +31,23 @@ The core team handles generic schema changes that affect multiple domains or pot
 
  - @geometrygym
  - @Jesusbill
+ - @krande
+
+# Domain team: MEPF
+
+ - @CyrilWaechter
 
 # Domain team: Energy
 
  - @CyrilWaechter
+
+# Domain team: Lighting
+
+ - @Moult
+
+# Domain team: Landscape
+
+ - ?
 
 # Domain team: Facility Management
 
