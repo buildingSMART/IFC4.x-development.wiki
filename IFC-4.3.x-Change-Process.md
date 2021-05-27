@@ -1,3 +1,6 @@
+
+![The IFC 4.3.x update process](https://raw.githubusercontent.com/buildingSMART/IFC4.3.x-development/master/docs/img/IFC4-3-update_process.png)
+
 1. [New] Change proposed by anyone via new issue creation
 2. [Allocated] Change is allocated to review teams
 3. [Proposal] Proposal is formalised
@@ -75,3 +78,8 @@ The core team handles generic schema changes that affect multiple domains or pot
  - @TLiebich
  - @Moult
  - @SigmaDimensions
+
+# Domain team: Quantities
+
+ - JanK
+
