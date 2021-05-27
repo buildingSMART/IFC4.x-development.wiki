@@ -6,6 +6,8 @@
 6. [Rejected] Proposal is rejected, or ...
 7. [Invalid] No proposal is valid, or does not make sense
 
+Decisions are to be made with respect to the [ten principles for a future IFC](https://github.com/buildingSMART/NextGen-IFC/wiki/Ten-principles-for-a-future-IFC).
+
 Review teams:
 
 # Core team
