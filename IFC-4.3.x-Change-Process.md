@@ -32,7 +32,7 @@ The core team handles generic schema changes that affect multiple domains or pot
 
 # Domain team: Structural
 
- - @geometrygym
+ - @jmirtsch
  - @Jesusbill
  - @krande
 
