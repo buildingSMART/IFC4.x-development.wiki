@@ -21,6 +21,10 @@ The core team handles generic schema changes that affect multiple domains or pot
  - @berlotti
  - @aothms
  - @Moult
+ - Nick Nisbet
+ - Peter Bonsma
+ - Andreas Pinzenöhler
+ - Evandro Alfieri
 
 # Domain team: Building
 
@@ -44,7 +48,7 @@ The core team handles generic schema changes that affect multiple domains or pot
 
  - @CyrilWaechter
 
-# Domain team: Lighting
+# Domain team: Rendering, Lighting, and Textures
 
  - @Moult
 
