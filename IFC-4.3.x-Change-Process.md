@@ -58,7 +58,7 @@ The core team handles generic schema changes that affect multiple domains or pot
 
 # Domain team: Facility Management
 
- - Bill East
+ - @billeast Bill East
  - Shawn O'Keeffe
 
 # Domain team: Geolocation and GIS
