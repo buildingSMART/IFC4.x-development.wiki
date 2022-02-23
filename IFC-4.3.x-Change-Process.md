@@ -22,7 +22,7 @@ The core team handles generic schema changes that affect multiple domains or pot
  - @aothms
  - @Moult
  - Nick Nisbet
- - Peter Bonsma
+ - @peterrdf Peter Bonsma
  - Andreas Pinzenöhler
  - Evandro Alfieri
 
@@ -69,7 +69,8 @@ The core team handles generic schema changes that affect multiple domains or pot
 
 # Domain team: Infra
 
- - ?
+ - @czapplitec
+ - @SergejMuhic
 
 # Domain team: Costing
 
